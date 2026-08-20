@@ -1,0 +1,16 @@
+{
+    "name": "Красная тема",
+    "type": "dark",
+    "colors": {
+        "primary": "#2a1a1a",
+        "secondary": "#3a2a2a",
+        "accent": "#ff4444",
+        "text": "#ffffff",
+        "text_secondary": "#cccccc",
+        "border": "#553333",
+        "selection": "#ff4444",
+        "selection_inactive": "#553333",
+        "hover": "#3a2a2a"
+    },
+    "qss": "QMainWindow, QWidget { background-color: %primary%; color: %text%; font-family: \"Segoe UI\", Arial; } QListWidget { background-color: transparent; border: 1px solid %border%; border-radius: 4px; outline: 0; } QListWidget:focus { border: 2px solid %accent%; } QListWidget::item { padding: 8px; border-bottom: 1px solid %border%; color: %text%; } QListWidget::item:hover { background-color: %hover%; } QListWidget:focus::item:selected { background-color: %selection%; color: white; } QListWidget:!focus::item:selected { background-color: %selection_inactive%; color: %text_secondary%; } QPushButton { background-color: %secondary%; color: %text%; border: none; padding: 8px 16px; border-radius: 4px; font-weight: bold; } QPushButton:hover { background-color: %hover%; } QPushButton:pressed { background-color: %accent%; } QMenu { background-color: %primary%; color: %text%; border: 1px solid %border%; } QMenu::item:selected { background-color: %selection%; }"
+}

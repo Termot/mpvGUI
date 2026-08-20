@@ -1,0 +1,8 @@
+{
+  "mpv_path": "C:/Users/sir/Desktop/mpv/mpv.exe",
+  "window_width": 800,
+  "window_height": 600,
+  "playlist_count": 30,
+  "launch_params": "--no-border --profile=nothing",
+  "style": "dark"
+}
